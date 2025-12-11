@@ -1,0 +1,862 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+	title="Ёлки к Новому Году - Живые и Искусственные Ёлки с Доставкой"
+	description="Купите живые русские и датские ёлки или искусственные ёлки с доставкой. Акция 'Ёлка под ключ': ёлка + подставка + доставка. Успейте заказать до Нового Года!"
+>
+	<div class="hero">
+		<div class="container">
+			<h1>Новогодние Ёлки с Доставкой</h1>
+			<p class="subtitle">Живые и искусственные ёлки высочайшего качества</p>
+
+			<div id="countdown" class="countdown">
+				<div class="countdown-title">До Нового Года осталось:</div>
+				<div class="countdown-timer">
+					<div class="time-block">
+						<span id="days" class="time-value">00</span>
+						<span class="time-label">дней</span>
+					</div>
+					<div class="time-block">
+						<span id="hours" class="time-value">00</span>
+						<span class="time-label">часов</span>
+					</div>
+					<div class="time-block">
+						<span id="minutes" class="time-value">00</span>
+						<span class="time-label">минут</span>
+					</div>
+					<div class="time-block">
+						<span id="seconds" class="time-value">00</span>
+						<span class="time-label">секунд</span>
+					</div>
+				</div>
+			</div>
+
+			<a href="#catalog" class="cta-button">Выбрать ёлку</a>
+		</div>
+	</div>
+
+	<section id="all-inclusive" class="all-inclusive">
+		<div class="container">
+			<h2>Ёлка под ключ</h2>
+			<p class="section-subtitle">Всё включено - забудьте о лишних хлопотах</p>
+
+			<div class="features-grid">
+				<div class="feature-card">
+					<div class="feature-icon">🌲</div>
+					<h3>Качественная Ёлка</h3>
+					<p>Свежие живые ёлки или премиум искусственные с пышными ветками</p>
+				</div>
+				<div class="feature-card">
+					<div class="feature-icon">⚙️</div>
+					<h3>Прочная Подставка</h3>
+					<p>Надёжная подставка для устойчивости и долгого сохранения свежести</p>
+				</div>
+				<div class="feature-card">
+					<div class="feature-icon">🚚</div>
+					<h3>Быстрая Доставка</h3>
+					<p>Бесплатная доставка по городу в удобное для вас время</p>
+				</div>
+			</div>
+
+			<div class="price-highlight">
+				<div class="price-tag">
+					<span class="price-label">Пакет "Ёлка под ключ"</span>
+					<span class="price-value">от 2 990 ₽</span>
+				</div>
+				<a href="#order-form" class="cta-button secondary">Заказать сейчас</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="catalog" class="catalog">
+		<div class="container">
+			<h2>Каталог Ёлок</h2>
+			<p class="section-subtitle">Выберите идеальную ёлку для вашего дома</p>
+
+			<div class="catalog-section">
+				<h3 class="catalog-category">Живые Ёлки</h3>
+				<div class="trees-grid">
+					<div class="tree-card">
+						<div class="tree-image">🌲</div>
+						<h4>Русская Ель</h4>
+						<p class="tree-description">Классическая новогодняя красавица с насыщенным хвойным ароматом и густыми ветками</p>
+						<ul class="tree-features">
+							<li>Высота: 1.5 - 2.5 метра</li>
+							<li>Ярко выраженный аромат</li>
+							<li>Пышная крона</li>
+							<li>Долго держит иголки</li>
+						</ul>
+						<div class="tree-price">от 1 500 ₽</div>
+						<button class="tree-button" data-tree="Русская живая ель">Заказать</button>
+					</div>
+
+					<div class="tree-card featured">
+						<div class="badge">Хит продаж</div>
+						<div class="tree-image">🎄</div>
+						<h4>Датская Ель</h4>
+						<p class="tree-description">Премиум выбор - идеальная форма, длинные иголки и насыщенный зелёный цвет</p>
+						<ul class="tree-features">
+							<li>Высота: 1.5 - 2.5 метра</li>
+							<li>Не осыпается долго</li>
+							<li>Правильная форма</li>
+							<li>Мягкие иголки</li>
+						</ul>
+						<div class="tree-price">от 2 500 ₽</div>
+						<button class="tree-button" data-tree="Датская живая ель">Заказать</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="catalog-section">
+				<h3 class="catalog-category">Искусственные Ёлки</h3>
+				<div class="trees-grid">
+					<div class="tree-card">
+						<div class="tree-image">🎄</div>
+						<h4>Искусственная Ель Премиум</h4>
+						<p class="tree-description">Неотличимая от настоящей - реалистичная хвоя, прослужит много лет</p>
+						<ul class="tree-features">
+							<li>Высота: 1.5 - 2.5 метра</li>
+							<li>Многоразовое использование</li>
+							<li>Не осыпается</li>
+							<li>Лёгкая сборка</li>
+						</ul>
+						<div class="tree-price">от 3 500 ₽</div>
+						<button class="tree-button" data-tree="Искусственная ель премиум">Заказать</button>
+					</div>
+
+					<div class="tree-card">
+						<div class="tree-image">✨</div>
+						<h4>Искусственная Ель Люкс</h4>
+						<p class="tree-description">С эффектом заснеженности и встроенной подсветкой - волшебство в вашем доме</p>
+						<ul class="tree-features">
+							<li>Высота: 1.8 - 2.5 метра</li>
+							<li>Встроенные LED-огни</li>
+							<li>Эффект снега</li>
+							<li>Премиум качество</li>
+						</ul>
+						<div class="tree-price">от 6 500 ₽</div>
+						<button class="tree-button" data-tree="Искусственная ель люкс">Заказать</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="advantages" class="advantages">
+		<div class="container">
+			<h2>Почему выбирают нас</h2>
+			<div class="advantages-grid">
+				<div class="advantage-item">
+					<div class="advantage-icon">✓</div>
+					<h4>100% Свежие</h4>
+					<p>Все живые ёлки срублены не более 3 дней назад</p>
+				</div>
+				<div class="advantage-item">
+					<div class="advantage-icon">✓</div>
+					<h4>Гарантия качества</h4>
+					<p>Заменим ёлку, если она вам не понравится</p>
+				</div>
+				<div class="advantage-item">
+					<div class="advantage-icon">✓</div>
+					<h4>Быстрая доставка</h4>
+					<p>Доставим в день заказа или в удобное время</p>
+				</div>
+				<div class="advantage-item">
+					<div class="advantage-icon">✓</div>
+					<h4>Низкие цены</h4>
+					<p>Работаем напрямую с поставщиками без посредников</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="order-form" class="order-section">
+		<div class="container">
+			<h2>Оформить Заказ</h2>
+			<p class="section-subtitle">Заполните форму и мы свяжемся с вами в течение 15 минут</p>
+
+			<form id="orderForm" class="order-form">
+				<div class="form-row">
+					<div class="form-group">
+						<label for="name">Ваше имя *</label>
+						<input type="text" id="name" name="name" required placeholder="Иван Иванов">
+					</div>
+					<div class="form-group">
+						<label for="phone">Телефон *</label>
+						<input type="tel" id="phone" name="phone" required placeholder="+7 (999) 123-45-67">
+					</div>
+				</div>
+
+				<div class="form-group">
+					<label for="email">Email (необязательно)</label>
+					<input type="email" id="email" name="email" placeholder="example@mail.ru">
+				</div>
+
+				<div class="form-group">
+					<label for="tree_type">Выберите ёлку *</label>
+					<select id="tree_type" name="tree_type" required>
+						<option value="">-- Выберите тип ёлки --</option>
+						<option value="Русская живая ель">Русская живая ель</option>
+						<option value="Датская живая ель">Датская живая ель (хит продаж)</option>
+						<option value="Искусственная ель премиум">Искусственная ель премиум</option>
+						<option value="Искусственная ель люкс">Искусственная ель люкс</option>
+					</select>
+				</div>
+
+				<div class="form-group">
+					<label for="delivery_address">Адрес доставки *</label>
+					<input type="text" id="delivery_address" name="delivery_address" required placeholder="ул. Пушкина, д. 10, кв. 5">
+				</div>
+
+				<div class="form-group">
+					<label for="message">Дополнительная информация</label>
+					<textarea id="message" name="message" rows="4" placeholder="Желаемое время доставки, особые пожелания..."></textarea>
+				</div>
+
+				<button type="submit" class="submit-button" id="submitBtn">
+					<span id="submitText">Отправить заявку</span>
+				</button>
+
+				<div id="formMessage" class="form-message"></div>
+			</form>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+			<p>&copy; 2024 Новогодние Ёлки. Все права защищены.</p>
+			<p>Доставка живых и искусственных ёлок по всему городу</p>
+		</div>
+	</footer>
+</Layout>
+
+<style>
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	:root {
+		--primary-color: #1e7e34;
+		--secondary-color: #c41e3a;
+		--dark-green: #0d4f1e;
+		--light-green: #e8f5e9;
+		--gold: #ffd700;
+		--text-dark: #2c3e50;
+		--text-light: #ecf0f1;
+		--bg-light: #f8f9fa;
+		--shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+		--shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 20px;
+	}
+
+	.hero {
+		background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-color) 100%);
+		color: var(--text-light);
+		padding: 100px 20px 80px;
+		text-align: center;
+		position: relative;
+		overflow: hidden;
+	}
+
+	.hero::before {
+		content: '❄️ ❄️ ❄️ ❄️ ❄️ ❄️ ❄️';
+		position: absolute;
+		top: 20px;
+		left: 0;
+		right: 0;
+		font-size: 2rem;
+		opacity: 0.3;
+		animation: snowfall 10s linear infinite;
+	}
+
+	@keyframes snowfall {
+		0% { transform: translateY(0); }
+		100% { transform: translateY(50px); }
+	}
+
+	.hero h1 {
+		font-size: 3.5rem;
+		margin-bottom: 20px;
+		font-weight: 700;
+		text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+	}
+
+	.subtitle {
+		font-size: 1.5rem;
+		margin-bottom: 40px;
+		opacity: 0.95;
+	}
+
+	.countdown {
+		background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(10px);
+		border-radius: 20px;
+		padding: 30px;
+		margin: 40px auto;
+		max-width: 700px;
+		border: 2px solid rgba(255, 255, 255, 0.2);
+	}
+
+	.countdown-title {
+		font-size: 1.3rem;
+		margin-bottom: 20px;
+		font-weight: 600;
+	}
+
+	.countdown-timer {
+		display: flex;
+		justify-content: center;
+		gap: 20px;
+		flex-wrap: wrap;
+	}
+
+	.time-block {
+		background: rgba(255, 255, 255, 0.15);
+		padding: 20px 25px;
+		border-radius: 15px;
+		min-width: 120px;
+		border: 1px solid rgba(255, 255, 255, 0.3);
+	}
+
+	.time-value {
+		display: block;
+		font-size: 3rem;
+		font-weight: 700;
+		color: var(--gold);
+		text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+	}
+
+	.time-label {
+		display: block;
+		font-size: 0.9rem;
+		margin-top: 5px;
+		opacity: 0.9;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.cta-button {
+		display: inline-block;
+		background: var(--secondary-color);
+		color: white;
+		padding: 18px 45px;
+		font-size: 1.2rem;
+		border-radius: 50px;
+		text-decoration: none;
+		font-weight: 600;
+		transition: all 0.3s ease;
+		box-shadow: var(--shadow-lg);
+		margin-top: 20px;
+	}
+
+	.cta-button:hover {
+		background: #a01729;
+		transform: translateY(-2px);
+		box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+	}
+
+	.cta-button.secondary {
+		background: var(--primary-color);
+	}
+
+	.cta-button.secondary:hover {
+		background: var(--dark-green);
+	}
+
+	section {
+		padding: 80px 20px;
+	}
+
+	h2 {
+		font-size: 2.8rem;
+		color: var(--text-dark);
+		text-align: center;
+		margin-bottom: 15px;
+	}
+
+	.section-subtitle {
+		text-align: center;
+		font-size: 1.2rem;
+		color: #666;
+		margin-bottom: 50px;
+	}
+
+	.all-inclusive {
+		background: var(--light-green);
+	}
+
+	.features-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 30px;
+		margin-bottom: 50px;
+	}
+
+	.feature-card {
+		background: white;
+		padding: 40px 30px;
+		border-radius: 15px;
+		text-align: center;
+		box-shadow: var(--shadow);
+		transition: transform 0.3s ease;
+	}
+
+	.feature-card:hover {
+		transform: translateY(-5px);
+		box-shadow: var(--shadow-lg);
+	}
+
+	.feature-icon {
+		font-size: 4rem;
+		margin-bottom: 20px;
+	}
+
+	.feature-card h3 {
+		font-size: 1.5rem;
+		color: var(--primary-color);
+		margin-bottom: 15px;
+	}
+
+	.feature-card p {
+		color: #666;
+		line-height: 1.6;
+	}
+
+	.price-highlight {
+		background: white;
+		padding: 40px;
+		border-radius: 20px;
+		text-align: center;
+		box-shadow: var(--shadow-lg);
+		border: 3px solid var(--primary-color);
+	}
+
+	.price-tag {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 15px;
+		margin-bottom: 30px;
+	}
+
+	.price-label {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		font-weight: 600;
+	}
+
+	.price-value {
+		font-size: 3rem;
+		color: var(--secondary-color);
+		font-weight: 700;
+	}
+
+	.catalog {
+		background: white;
+	}
+
+	.catalog-section {
+		margin-bottom: 60px;
+	}
+
+	.catalog-category {
+		font-size: 2rem;
+		color: var(--primary-color);
+		margin-bottom: 30px;
+		padding-left: 20px;
+		border-left: 5px solid var(--primary-color);
+	}
+
+	.trees-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 30px;
+	}
+
+	.tree-card {
+		background: var(--bg-light);
+		border-radius: 20px;
+		padding: 30px;
+		box-shadow: var(--shadow);
+		transition: all 0.3s ease;
+		position: relative;
+		border: 2px solid transparent;
+	}
+
+	.tree-card.featured {
+		border-color: var(--gold);
+		background: linear-gradient(135deg, #fffef7 0%, #fff9e6 100%);
+	}
+
+	.tree-card:hover {
+		transform: translateY(-5px);
+		box-shadow: var(--shadow-lg);
+	}
+
+	.badge {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+		background: var(--gold);
+		color: var(--text-dark);
+		padding: 8px 15px;
+		border-radius: 20px;
+		font-size: 0.85rem;
+		font-weight: 600;
+	}
+
+	.tree-image {
+		font-size: 5rem;
+		text-align: center;
+		margin-bottom: 20px;
+	}
+
+	.tree-card h4 {
+		font-size: 1.6rem;
+		color: var(--text-dark);
+		margin-bottom: 15px;
+		text-align: center;
+	}
+
+	.tree-description {
+		color: #666;
+		line-height: 1.6;
+		margin-bottom: 20px;
+		text-align: center;
+	}
+
+	.tree-features {
+		list-style: none;
+		margin: 20px 0;
+	}
+
+	.tree-features li {
+		padding: 8px 0;
+		color: #555;
+		position: relative;
+		padding-left: 25px;
+	}
+
+	.tree-features li::before {
+		content: '✓';
+		position: absolute;
+		left: 0;
+		color: var(--primary-color);
+		font-weight: bold;
+	}
+
+	.tree-price {
+		font-size: 2rem;
+		color: var(--secondary-color);
+		font-weight: 700;
+		text-align: center;
+		margin: 20px 0;
+	}
+
+	.tree-button {
+		width: 100%;
+		background: var(--primary-color);
+		color: white;
+		border: none;
+		padding: 15px;
+		font-size: 1.1rem;
+		border-radius: 10px;
+		cursor: pointer;
+		font-weight: 600;
+		transition: all 0.3s ease;
+	}
+
+	.tree-button:hover {
+		background: var(--dark-green);
+		transform: scale(1.02);
+	}
+
+	.advantages {
+		background: var(--bg-light);
+	}
+
+	.advantages-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 30px;
+	}
+
+	.advantage-item {
+		text-align: center;
+		padding: 30px 20px;
+	}
+
+	.advantage-icon {
+		width: 80px;
+		height: 80px;
+		background: var(--primary-color);
+		color: white;
+		border-radius: 50%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 2.5rem;
+		margin: 0 auto 20px;
+		font-weight: bold;
+	}
+
+	.advantage-item h4 {
+		font-size: 1.3rem;
+		color: var(--text-dark);
+		margin-bottom: 10px;
+	}
+
+	.advantage-item p {
+		color: #666;
+		line-height: 1.6;
+	}
+
+	.order-section {
+		background: linear-gradient(135deg, var(--primary-color) 0%, var(--dark-green) 100%);
+		color: var(--text-light);
+	}
+
+	.order-section h2,
+	.order-section .section-subtitle {
+		color: var(--text-light);
+	}
+
+	.order-form {
+		background: white;
+		padding: 50px;
+		border-radius: 20px;
+		max-width: 700px;
+		margin: 0 auto;
+		box-shadow: var(--shadow-lg);
+	}
+
+	.form-row {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 20px;
+	}
+
+	.form-group {
+		margin-bottom: 25px;
+	}
+
+	.form-group label {
+		display: block;
+		color: var(--text-dark);
+		font-weight: 600;
+		margin-bottom: 8px;
+		font-size: 1rem;
+	}
+
+	.form-group input,
+	.form-group select,
+	.form-group textarea {
+		width: 100%;
+		padding: 15px;
+		border: 2px solid #ddd;
+		border-radius: 10px;
+		font-size: 1rem;
+		transition: border-color 0.3s ease;
+		font-family: inherit;
+	}
+
+	.form-group input:focus,
+	.form-group select:focus,
+	.form-group textarea:focus {
+		outline: none;
+		border-color: var(--primary-color);
+	}
+
+	.submit-button {
+		width: 100%;
+		background: var(--secondary-color);
+		color: white;
+		border: none;
+		padding: 18px;
+		font-size: 1.2rem;
+		border-radius: 10px;
+		cursor: pointer;
+		font-weight: 600;
+		transition: all 0.3s ease;
+		margin-top: 10px;
+	}
+
+	.submit-button:hover {
+		background: #a01729;
+		transform: scale(1.02);
+	}
+
+	.submit-button:disabled {
+		background: #ccc;
+		cursor: not-allowed;
+		transform: none;
+	}
+
+	.form-message {
+		margin-top: 20px;
+		padding: 15px;
+		border-radius: 10px;
+		text-align: center;
+		font-weight: 600;
+		display: none;
+	}
+
+	.form-message.success {
+		background: #d4edda;
+		color: #155724;
+		border: 1px solid #c3e6cb;
+		display: block;
+	}
+
+	.form-message.error {
+		background: #f8d7da;
+		color: #721c24;
+		border: 1px solid #f5c6cb;
+		display: block;
+	}
+
+	.footer {
+		background: var(--text-dark);
+		color: var(--text-light);
+		padding: 40px 20px;
+		text-align: center;
+	}
+
+	.footer p {
+		margin: 10px 0;
+		opacity: 0.9;
+	}
+
+	@media (max-width: 768px) {
+		.hero h1 {
+			font-size: 2.2rem;
+		}
+
+		.subtitle {
+			font-size: 1.2rem;
+		}
+
+		.countdown {
+			padding: 20px;
+		}
+
+		.time-block {
+			min-width: 90px;
+			padding: 15px 20px;
+		}
+
+		.time-value {
+			font-size: 2rem;
+		}
+
+		h2 {
+			font-size: 2rem;
+		}
+
+		.order-form {
+			padding: 30px 20px;
+		}
+
+		.form-row {
+			grid-template-columns: 1fr;
+		}
+
+		.price-value {
+			font-size: 2.2rem;
+		}
+	}
+</style>
+
+<script>
+	function updateCountdown() {
+		const newYear = new Date('2026-01-01T00:00:00').getTime();
+		const now = new Date().getTime();
+		const distance = newYear - now;
+
+		if (distance < 0) {
+			document.getElementById('countdown')!.innerHTML =
+				'<div class="countdown-title">С Новым Годом! 🎉</div>';
+			return;
+		}
+
+		const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+		const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+		const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+		const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+		document.getElementById('days')!.textContent = days.toString().padStart(2, '0');
+		document.getElementById('hours')!.textContent = hours.toString().padStart(2, '0');
+		document.getElementById('minutes')!.textContent = minutes.toString().padStart(2, '0');
+		document.getElementById('seconds')!.textContent = seconds.toString().padStart(2, '0');
+	}
+
+	updateCountdown();
+	setInterval(updateCountdown, 1000);
+
+	document.querySelectorAll('.tree-button').forEach(button => {
+		button.addEventListener('click', (e) => {
+			const treeType = (e.target as HTMLButtonElement).getAttribute('data-tree');
+			const selectElement = document.getElementById('tree_type') as HTMLSelectElement;
+			if (selectElement && treeType) {
+				selectElement.value = treeType;
+			}
+			document.getElementById('order-form')?.scrollIntoView({ behavior: 'smooth' });
+		});
+	});
+
+	document.getElementById('orderForm')?.addEventListener('submit', async (e) => {
+		e.preventDefault();
+
+		const form = e.target as HTMLFormElement;
+		const submitBtn = document.getElementById('submitBtn') as HTMLButtonElement;
+		const submitText = document.getElementById('submitText') as HTMLSpanElement;
+		const formMessage = document.getElementById('formMessage') as HTMLDivElement;
+
+		submitBtn.disabled = true;
+		submitText.textContent = 'Отправка...';
+		formMessage.style.display = 'none';
+
+		const formData = new FormData(form);
+		const data = Object.fromEntries(formData.entries());
+
+		try {
+			const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL || '';
+			const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || '';
+
+			const response = await fetch(`${supabaseUrl}/functions/v1/submit-order`, {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+					'Authorization': `Bearer ${supabaseKey}`,
+				},
+				body: JSON.stringify(data),
+			});
+
+			const result = await response.json();
+
+			if (result.success) {
+				formMessage.className = 'form-message success';
+				formMessage.textContent = '✓ Заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.';
+				form.reset();
+			} else {
+				throw new Error(result.error || 'Ошибка отправки');
+			}
+		} catch (error) {
+			formMessage.className = 'form-message error';
+			formMessage.textContent = '✗ Произошла ошибка. Пожалуйста, попробуйте позже или позвоните нам.';
+		} finally {
+			submitBtn.disabled = false;
+			submitText.textContent = 'Отправить заявку';
+		}
+	});
+</script>
+</Layout>
